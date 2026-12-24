@@ -12,9 +12,13 @@ import { PrivacyPage } from './pages/PrivacyPage';
 import { ReferencesPage } from './pages/ReferencesPage';
 import { ServicesPage } from './pages/ServicesPage';
 
-export default function App() {
+interface AppProps {
+  initialPath?: string;
+}
+
+export default function App({ initialPath }: AppProps) {
   const [pathname, setPathname] = useState<string>(() =>
-    typeof window !== 'undefined' ? window.location.pathname : '/'
+    initialPath ?? (typeof window !== 'undefined' ? window.location.pathname : '/')
   );
 
   const navigate = useCallback((href: string) => {
