@@ -1,0 +1,29 @@
+# robots.txt for origo-ik.com
+# Arama motorlari ve yapay zeka tabanli yanit motorlari (AISEO / GEO) icin yapilandirilmistir.
+
+User-agent: *
+Allow: /
+
+# AI & Search Answer Bots
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://origo-ik.com/sitemap.xml

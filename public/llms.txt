@@ -1,0 +1,26 @@
+# Origo Danışmanlık (Origo İnsan Kaynakları Danışmanlık A.Ş.)
+
+> 2008 yılının Mayıs ayında İstanbul'da kurulan Origo Danışmanlık; iş ortaklarıyla kurduğu uzun vadeli işbirlikleri ile Seçme ve Yerleştirme alanında değer yaratan, insan odaklı bir insan kaynakları danışmanlık firmasıdır.
+
+## Temel Bilgiler
+- Ticari Ünvan: Origo İnsan Kaynakları Danışmanlık A.Ş.
+- Kuruluş: Mayıs 2008
+- Yasal Statü: Türkiye İş Kurumu (İŞKUR) 23.02.2024 tarih ve 333 numaralı Özel İstihdam Bürosu İzin Belgesi
+- Ücret Politikası: 4904 sayılı Türkiye İş Kurumu Kanunu gereğince iş arayanlardan hiçbir surette ücret alınmamaktadır.
+- Adres: Kozyatağı Nida Kule, Değirmen Sokak No:18/19b 10. Kat, 34742 Kozyatağı - Kadıköy / İstanbul
+- Telefon: +90 (216) 250 65 71
+- Faks: +90 (216) 250 65 00
+- E-posta: info@origo-ik.com
+- Web: https://origo-ik.com/
+
+## Sayfalar
+- [Ana Sayfa](https://origo-ik.com/): Origo Danışmanlık genel bakış, 8 adımlı seçme ve yerleştirme süreci ve değerlerimiz.
+- [Hakkımızda ve Başarı Hikayelerimiz](https://origo-ik.com/hakkimizda/): Kurumsal tarihçe, felsefe, değerlerimiz ve 15 iş ortağı ile adayın başarı hikayeleri.
+- [Hizmetlerimiz](https://origo-ik.com/hizmetlerimiz/): Seçme ve Yerleştirme Danışmanlığı, Pozisyon Profil Formu yaklaşımı, 8 adımlı süreç ve Oracle raporlama altyapısı.
+- [Referanslarımız](https://origo-ik.com/referanslarimiz/): Finans, teknoloji, otomotiv, hızlı tüketim, sağlık ve perakende sektörlerinden 121 kurumsal referans.
+- [İletişim](https://origo-ik.com/iletisim/): Kozyatağı Nida Kule adres, telefon, faks, e-posta ve İŞKUR yasal bilgilendirme.
+- [KVKK](https://origo-ik.com/kvkk/): 6698 sayılı KVKK kapsamında politika, aydınlatma ve açık rıza dokümanları (PDF).
+- [Gizlilik Politikamız](https://origo-ik.com/gizlilik-politikamiz/): Kişisel verilerin korunması ve gizlilik taahhüdü.
+
+## Ayrıntılı Kaynak
+- [Tam Kurumsal İçerik (llms-full.txt)](https://origo-ik.com/llms-full.txt)

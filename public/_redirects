@@ -1,0 +1,4 @@
+# Cloudflare Pages Redirects
+# Eski Basari Hikayelerimiz sayfasi Hakkimizda altindaki bolume 301 ile yonlendirilir.
+/basari-hikayelerimiz /hakkimizda/#basari-hikayelerimiz 301
+/basari-hikayelerimiz/ /hakkimizda/#basari-hikayelerimiz 301

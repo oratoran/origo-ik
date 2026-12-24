@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Public Sans", system-ui, -apple-system, sans-serif;
+
+  --color-origo-red: #C8102E;
+  --color-origo-red-dark: #A50D26;
+  --color-origo-red-wash: #FDF2F4;
+  --color-ink: #141416;
+  --color-ink-secondary: #4A4D55;
+  --color-ink-muted: #686C75;
+  --color-paper: #FAFAFA;
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #F3F3F5;
+  --color-hairline: #E6E6EA;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid var(--color-origo-red);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.client-logo-img {
+  filter: grayscale(100%) contrast(1.04);
+  opacity: 0.82;
+  transition: filter 180ms cubic-bezier(0.16, 1, 0.3, 1), opacity 180ms cubic-bezier(0.16, 1, 0.3, 1), transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.client-logo-card:hover .client-logo-img {
+  filter: grayscale(0%) contrast(1);
+  opacity: 1;
+  transform: scale(1.03);
+}
